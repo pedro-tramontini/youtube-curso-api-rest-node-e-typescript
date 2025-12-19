@@ -16,6 +16,7 @@ export default defineConfig([
     { rules: {
         "semi": ["warn", "always"],
         "indent": ["error", 4],
-        "@typescript-eslint-no-empty-interface": ["off"]
+        "@typescript-eslint-no-empty-interface": ["off"],
+        "@typescript-eslint/no-empty-object-type": ["off"]
     } }
 ]);
